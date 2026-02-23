@@ -14,5 +14,15 @@ public class VocalAnalyzerCoreModule: Module {
       // Placeholder for now
       return 0.0
     }
+
+    Function("calculateSpectralCentroid") { (audioBuffer: [Float], sampleRate: Float) -> Float in
+      // Placeholder for now
+      return 0.0
+    }
+
+    Function("calculateMfcc") { (audioBuffer: [Float], sampleRate: Float, numCoeffs: Int) -> [Float] in
+      // Placeholder for now
+      return [Float](repeating: 0.0, count: numCoeffs)
+    }
   }
 }

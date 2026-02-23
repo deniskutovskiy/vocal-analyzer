@@ -11,6 +11,15 @@ class VocalAnalyzerCoreModule extends NativeModule<VocalAnalyzerCoreModuleEvents
     }
     return Math.sqrt(sum / audioBuffer.length);
   }
+
+  calculateSpectralCentroid(audioBuffer: Float32Array, sampleRate: number): number {
+    // Basic JS implementation (simplified centroid without FFT for now, just for parity)
+    return 1000.0; // Placeholder
+  }
+
+  calculateMfcc(audioBuffer: Float32Array, sampleRate: number, numCoeffs: number): number[] {
+    return Array(numCoeffs).fill(0);
+  }
 }
 
 export default registerWebModule(VocalAnalyzerCoreModule, 'VocalAnalyzerCore');
