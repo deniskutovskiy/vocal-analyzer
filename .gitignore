@@ -1,0 +1,38 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# macOS
+.DS_Store
+
+# React Native & Native Build
+apps/*/ios/build/
+apps/*/ios/Pods/
+apps/*/android/app/build/
+apps/*/android/.gradle/
+apps/*/android/local.properties
+apps/mobile/.expo
+
+# Rust / Cargo
+packages/core/rust-core/target/
+
+# Xcode
+build/
+*.build/
+DerivedData/
+
+# IDEs
+.idea/
+.vscode/
+
+# Env files
+.env
+.env.local
+.env.*.local

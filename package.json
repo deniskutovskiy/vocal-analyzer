@@ -1,0 +1,16 @@
+{
+  "name": "vocal-analyzer",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "android": "yarn workspace mobile android",
+    "ios": "yarn workspace mobile ios",
+    "ios:release": "yarn workspace mobile ios:release",
+    "start": "yarn workspace mobile start",
+    "web": "yarn workspace mobile web"
+  }
+}
